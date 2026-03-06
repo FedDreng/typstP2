@@ -1,0 +1,20 @@
+== Who uses Authorizations Systems?
+
+=== How do they benefit from different systems?
+// Frederik B.
+
+As told in the background, each different authorization systems have different properties, and has contrasting ways to choose who can or cannot gain access to systems/files. This means each system, fits into different organizations, for why they need it? How do they want to use it? How large is the organization? How involved in the system do they want to be? These are just some of the questions that can be asked then thinking which authorization system the organization needs. //(https://www.osohq.com/learn/rbac-vs-abac-vs-rebac-what-is-the-best-access-policy-paradigm)
+\
+\
+*RBAC* has many use cases and a various of benefits for its users, it of course has downsides too. RBAC is used both by smaller and larger organization whom have a clear role structure, and does not need a more complex and flexible way to who can gain access. As the permission is role-based, which allows for a role-hierarchy which for a organization that has clear and established roles, and what they do and gain access to makes it very easy to implement RBAC.Since the access control system is fairly simple, it also makes it a great starting point for people who want a access control system implemented into their organization // (https://www.secureentrysolutions.com/types-access-control-systems-dac/ & https://www.osohq.com/learn/rbac-vs-abac-vs-rebac-what-is-the-best-access-policy-paradigm)
+\
+\
+*ABAC* is a very flexible and complex Access control system, as mentioned in section 1.3.4 ABAC has a very high level of granularity with its multiple attributes. This means ABAC systems is high flexible, and adaptable to different scenarios. (kilde) Hence ABAC fits into many and different circumstances and organizations, from places where collaborative environments, highly regulated data, like military or government where a very high level of control is needed, but it also work in places where conditions change a lot, meaning the deciding who and what gains access can adapt to the changes. This is just some of the examples of where ABAC fits in. //(https://escape.tech/blog/access-control-models/)
+
+\
+*ReBAC* is also a flexible, adaptable, and highly granular access system, that bases it access on relationships as mention in section 1.3.3. This means ReBAC can fit into many organizations, as the way, teams and departments, all need access to the same file either created by someone else inside the team/department or related to them./*(https://awsmasterylabs.medium.com/rbac-vs-rebac-comparing-modern-access-control-paradigms-for-enterprise-systems-02c0f5823eda)*/ Hence ReBAC is easily scalable for larger or growing organizations, as only new relationship types is needed, not exponentially more roles. Because of this ReBAC is mostly used in Collaborative platforms, Content Management Systems, and in Multi-Tenant SaaS Applications used in Cloud Storage for some examples of where ReBAC is used.//(https://awsmasterylabs.medium.com/rbac-vs-rebac-comparing-modern-access-control-paradigms-for-enterprise-systems-02c0f5823eda) 
+\
+\
+*MAC* is a strict and not flexible and adaptable access system, as it has clear and precise policies as mentioned in section 1.3.2 is a central system where one PC enforces all policies, access, and permissions.@MACusecases MAC is beneficial where a high level of security, and a strich hierarchical structure is in place. It can be military, where documents are classified for a specific clearance level, meaning no one without a clearance level that is equal or exceeds that. @MACusecases It can also be a medical facility which handles patient records, which again only some people are allowed to see and write in. MAC is therefore advantageous in organizations, which require a rigid, clear and precise access control system, that can require the users to follow specific regulation or laws set in place to protect sensitive information. @MACusecases 
+
+=== What features do the users expect and use from a system?
